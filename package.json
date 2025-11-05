@@ -1,0 +1,14 @@
+{
+  "name": "telegram-expense-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon main.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "firebase": "^10.14.0",
+    "node-telegram-bot-api": "^0.63.0"
+  }
+}
